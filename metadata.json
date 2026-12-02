@@ -1,0 +1,6 @@
+{
+  "name": "NAJM MUSIC",
+  "description": "نجم ميوزيك — مشغل موسيقى متقدم واستوديو صوت وفصل مسارات بالذكاء الاصطناعي واستوديو درامز وكاريوكي لنظام أندرويد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

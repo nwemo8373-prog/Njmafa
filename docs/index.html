@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAJM MUSIC — نجم ميوزيك | AI Music Player & Audio Studio</title>
+  <style>
+    :root {
+      --bg: #06060c;
+      --surface: rgba(22, 25, 43, 0.78);
+      --violet: #9d4edd;
+      --blue: #00e5ff;
+      --silver: #d8dee9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at 15% 15%, rgba(157,78,221,0.22), transparent 45%),
+                  radial-gradient(circle at 85% 80%, rgba(0,229,255,0.18), transparent 45%),
+                  var(--bg);
+      color: var(--silver);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid rgba(216, 222, 233, 0.18);
+      border-radius: 28px;
+      padding: 42px 32px;
+      text-align: center;
+      backdrop-filter: blur(16px);
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(0,229,255,0.4);
+      color: var(--blue);
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 2.6rem; letter-spacing: -0.02em; }
+    .ar { font-size: 1.5rem; color: var(--blue); margin-top: 6px; }
+    p.lead { color: var(--muted); max-width: 680px; margin: 16px auto 28px; line-height: 1.6; }
+    .cta {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--violet), var(--blue));
+      color: #06060c;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid rgba(216, 222, 233, 0.14);
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .card h3 { color: var(--blue); margin-bottom: 8px; font-size: 1.05rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <span class="badge">Android Native • Kotlin + Jetpack Compose + Media3</span>
+      <h1>NAJM MUSIC</h1>
+      <div class="ar">نجم ميوزيك</div>
+      <p class="lead">
+        AI Premium Music Player &amp; Audio Studio. Offline MediaStore &amp; SAF playback,
+        Demucs AI Stem Separation (Vocals, Instrumental, Drums, Bass, Other), 9-Pad Drum Studio &amp;
+        16-Step Beat Maker, Hardware Equalizer DSP, Synchronized LRC Lyrics, Karaoke Mixer, and Bluetooth AVRCP.
+      </p>
+      <a class="cta" href="../releases/latest/download/najm-music-debug.apk">
+        Download Latest APK (GitHub Releases)
+      </a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>AI Stem Studio</h3>
+        <p>On-device ONNX Runtime HTDemucs separation plus optional self-hosted FastAPI Demucs cloud processing.</p>
+      </div>
+      <div class="card">
+        <h3>Drum Studio &amp; Beat Maker</h3>
+        <p>Low-latency 9-pad SoundPool engine with 6 drum kits including Arabic Percussion &amp; Oriental Drums.</p>
+      </div>
+      <div class="card">
+        <h3>Karaoke &amp; LRC Lyrics</h3>
+        <p>Time-synced bilingual lyrics, explicit-consent mic capture, and dual-track PCM vocal mixing.</p>
+      </div>
+      <div class="card">
+        <h3>Bluetooth &amp; Lockscreen</h3>
+        <p>Media3 MediaSessionService with car display AVRCP, lockscreen controls, and privacy metadata masking.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NAJM MUSIC</string>
+    <string name="app_name_ar">نجم ميوزيك</string>
+    <string name="app_tagline">AI Premium Music Player &amp; Audio Studio</string>
+    <string name="notification_channel_playback">NAJM Playback</string>
+    <string name="notification_channel_playback_desc">Media controls for music playback, lock screen, and Bluetooth</string>
+    <string name="hidden_track_title">NAJM MUSIC Active</string>
+    <string name="hidden_track_artist">Private Playback Mode</string>
+</resources>
